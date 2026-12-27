@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SkipAds</string>
+
+    <!-- Navegación -->
+    <string name="nav_overview">Inicio</string>
+    <string name="nav_rules">Reglas</string>
+    <string name="nav_simulator">Simulador</string>
+    <string name="nav_schema">Esquema</string>
+
+    <!-- Acciones comunes -->
+    <string name="action_select_config">Seleccionar config.</string>
+    <string name="action_import_short">Importar</string>
+    <string name="action_load_sample">Cargar ejemplo app_rules.json</string>
+    <string name="action_apply_json">Aplicar JSON</string>
+    <string name="action_export_json">Exportar JSON</string>
+    <string name="action_clear">Limpiar</string>
+    <string name="action_save_rule">Guardar regla</string>
+    <string name="action_reset_cache">Reiniciar caché</string>
+    <string name="action_dispatch_event">Enviar evento de ventana</string>
+    <string name="action_clear_log">Limpiar registro</string>
+    <string name="action_authorize_to_test">Autorizar servicio para probar</string>
+    <string name="action_copy_json">Copiar</string>
+
+    <!-- Pantalla de Inicio -->
+    <string name="overview_eyebrow">Control de accesibilidad · com.vindroid.skipads</string>
+    <string name="overview_title">Configuración de reglas y control del servicio</string>
+    <string name="overview_subtitle">Carga un archivo JSON de reglas para detectar anuncios de inicio y diálogos de actualización, autoriza el servicio de accesibilidad y prueba la ejecución en el simulador.</string>
+    <string name="overview_service_authorized">Servicio de accesibilidad autorizado</string>
+    <string name="overview_service_auth">Autorizar accesibilidad</string>
+    <string name="overview_service_state">Estado del servicio</string>
+    <string name="overview_service_state_sub">Refleja SkipAdsService y SharedPreferences</string>
+    <string name="status_enabled">Activo</string>
+    <string name="status_disabled">Inactivo</string>
+    <string name="metric_managed_packages">Apps gestionadas</string>
+    <string name="metric_custom_rules">Reglas personalizadas</string>
+    <string name="metric_default_rules">Reglas por defecto (跳过)</string>
+    <string name="metric_retry_window">Ventana de reintento</string>
+    <string name="metric_retry_value">200ms × 15</string>
+    <string name="overview_rule_file_none">Ninguno cargado</string>
+    <string name="overview_editor_title">Datos de configuración de reglas</string>
+    <string name="overview_editor_subtitle">Arreglo JSON guardado localmente y notificado vía RULE_UPDATE</string>
+    <string name="overview_editor_placeholder">[{"package": "com.test.app1", "rule": "default"}]</string>
+    <string name="error_rule_file_invalid">El archivo de reglas tiene errores y no se puede cargar</string>
+    <string name="error_import_failed">No se pudo leer el archivo seleccionado</string>
+    <string name="error_export_failed">No se pudo exportar el archivo de reglas</string>
+    <string name="msg_rules_loaded">Configuración cargada y aviso RULE_UPDATE enviado</string>
+    <string name="msg_rules_exported">Archivo app_rules.json exportado</string>
+    <string name="msg_rules_cleared">Se eliminaron todas las reglas</string>
+
+    <!-- Pantalla de Tabla de Reglas -->
+    <string name="rules_add_title">Agregar o anexar regla de app</string>
+    <string name="rules_add_subtitle">Si el paquete ya tiene una regla personalizada, la nueva entrada se agrega a su lista.</string>
+    <string name="rules_label_package">Nombre del paquete</string>
+    <string name="rules_hint_package">com.ejemplo.app</string>
+    <string name="rules_label_type">Tipo de regla</string>
+    <string name="rules_label_keyword">Palabra clave</string>
+    <string name="rules_hint_keyword">跳过</string>
+    <string name="rules_label_class">Clase Activity / Dialog</string>
+    <string name="rules_hint_class">Cualquier clase (opcional)</string>
+    <string name="rules_label_action">Acción</string>
+    <string name="rules_error_package_required">El nombre del paquete es obligatorio.</string>
+    <string name="rules_parsed_title">Reglas procesadas</string>
+    <string name="rules_search_hint">Filtrar paquete, clase o palabra clave…</string>
+    <string name="rules_filter_all">Todas</string>
+    <string name="rules_filter_custom">custom</string>
+    <string name="rules_filter_default">default</string>
+    <string name="rules_empty_title">No hay reglas cargadas</string>
+    <string name="rules_empty_subtitle">Importa un archivo JSON, agrega una regla arriba o carga el ejemplo integrado de AppRules/app_rules.json.</string>
+    <string name="cd_remove_package">Eliminar %1$s</string>
+    <string name="cd_clear_search">Limpiar búsqueda</string>
+
+    <!-- Pantalla del Simulador -->
+    <string name="sim_title">Simulador de eventos SkipAdsService</string>
+    <string name="sim_subtitle">Simula el envío de AccessibilityEvent, la deduplicación por windowId, los reintentos de 200ms × 15 y las acciones click/gesto/back.</string>
+    <string name="sim_label_package">Paquete del evento</string>
+    <string name="sim_label_class">Clase del evento</string>
+    <string name="sim_label_window_id">ID de ventana</string>
+    <string name="sim_label_delay_ms">Retraso de nodo (ms)</string>
+    <string name="sim_window_title">Ventana simulada de la app</string>
+    <string name="sim_no_matching_rule">Sin regla coincidente</string>
+    <string name="sim_polling">Consultando árbol de nodos cada 200ms…</string>
+    <string name="sim_dismissed_back">Diálogo cerrado (GLOBAL_ACTION_BACK)</string>
+    <string name="sim_dismissed_gesture">Anuncio omitido con toque gestual</string>
+    <string name="sim_dismissed_click">Anuncio omitido con clic en nodo</string>
+    <string name="sim_nodes_title">Nodos de accesibilidad de la ventana</string>
+    <string name="sim_trace_title">Registro de eventos SkipAdsService</string>
+    <string name="sim_trace_empty">Pulsa "Enviar evento de ventana" para ver el registro de ejecución de SkipAdsService.</string>
+    <string name="sim_cd_node_text">Texto del nodo %1$s</string>
+
+    <!-- Pantalla de Esquema -->
+    <string name="schema_title">Esquema de configuración de reglas</string>
+    <string name="schema_custom_title">Campos de regla personalizada</string>
+    <string name="schema_example_title">Ejemplo de configuración JSON</string>
+    <string name="schema_col_field">Campo</string>
+    <string name="schema_col_type">Tipo</string>
+    <string name="schema_col_desc">Descripción</string>
+    <string name="schema_copied">JSON de ejemplo copiado</string>
+</resources>
